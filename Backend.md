@@ -1,8 +1,10 @@
 #API
-Using NodeJS for making and execute command via API
+Using NodeJS for making and execute command via API,  it receives the JSON from client that contains data of searched text, create a file called ‘textInput.txt’ from the given data, then sent it to hdfs file system.
+
+Waiting for a callback, which executes pig once the ‘textInput.txt’ has been saved in the hdfs successfully. Pig will query in the preprocessed files, stored in the hdfs, then NodeJS will get the result file once the query has finished from hdfs, then send the result back to the client in the format of JSON.
 
 #Hadoop
-qweqwe
+under construction ...
 
 #PIG
 A platform for creating MapReduce programs used with Hadoop. The language for this platform is called Pig Latin. Pig Latin abstracts the programming from the Java MapReduce idiom into a notation which makes MapReduce programming high level, similar to that of SQL for RDBMSs.

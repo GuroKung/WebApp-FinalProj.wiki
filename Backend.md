@@ -4,7 +4,11 @@ Using NodeJS for making and execute command via API,  it receives the JSON from 
 Waiting for a callback, which executes pig once the ‘textInput.txt’ has been saved in the hdfs successfully. Pig will query in the preprocessed files, stored in the hdfs, then NodeJS will get the result file once the query has finished from hdfs, then send the result back to the client in the format of JSON.
 
 #Hadoop
-under construction ...
+An open-source software framework for distributed storage and distributed processing of very large data sets, consists of a storage part, known as Hadoop Distributed File System (HDFS), and a processing part called MapReduce. 
+
+We have setup and config master node and 2 slave nodes. First setup with master node, the hdfs file system and all input file store here. Once the configuration is finished, we have copy the hadoop file from master to all slave. so, all cluster has same configuration.
+
+Also, generate the ssh key and send slaves the public key to enable master and slaves node to communicate via ssh protocol.
 
 #PIG
 A platform for creating MapReduce programs used with Hadoop. The language for this platform is called Pig Latin. Pig Latin abstracts the programming from the Java MapReduce idiom into a notation which makes MapReduce programming high level, similar to that of SQL for RDBMSs.

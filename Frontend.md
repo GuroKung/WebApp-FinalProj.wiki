@@ -1,11 +1,14 @@
 # Load Balancer
-Using nginx as HTTP load balancer
+Using NGINX as HTTP load balancer
 
 Load balancing across multiple application instances is a commonly used technique for optimizing resource utilization, maximizing throughput, reducing latency, and ensuring fault-tolerant configurations.
 
 Load balancer method: round-robin
 
-- Edit or add web services at /etc/nginx/nginx.conf, then restart service with command nginx restart.
+- Edit or add web services at /etc/nginx/nginx.conf, then restart service with command  
+
+> nginx restart
+
 - After restart, you can access to web application with port 8080
 
 

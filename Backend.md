@@ -21,5 +21,18 @@ In the master node server, we have a pig file called ‘webAppProject.pig’ tha
 We use python and some external library called ‘gutenberg’ to pre-processing the file into the format that helps Pig query easier 
 
 #Issues & Bugs
+##Issues1
+API is able to execute file and command, but somehow it cannot receive text input via requests, then is unable to write into a ‘inputTextfile.txt’. So, pig processing data with same input and same output it send back to client.
 
-under construction ...
+Anyway, manual text input and pig execution in server given the properly output to API 
+
+##Suggestion & Solution
+It seems like I forget to use library called ‘body-parser’ , body-parser extracts the entire body portion of an incoming request stream and exposes it on req.body as something easier to interface with, by adding it should make the API working properly.
+
+##Issues2
+Pig is working properly, but if data is too much it might collapse I/O DataStream
+
+##Suggestion & Solution
+It probably because Pig read through all the files and lines that cause a lot of load. Another group that use Pig also say that they have some problem with memory too.
+
+So, try separating input, use smaller input or change hadoop processing method by change into HBase instead.
